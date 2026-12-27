@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cuentas Claras</title>
+<meta name="description" content="Contabilidad gratis para tiendas: ventas, inventario, fiados, gastos, caja y reportes.">
+<meta name="theme-color" content="#1f3a93">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="iconos/icono.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="iconos/icono-192.png">
+<link rel="stylesheet" href="css/estilos.css">
+<link rel="stylesheet" href="css/imprimir.css" media="print">
+</head>
+<body>
+<header class="tapa">
+  <a class="marca" href="#/inicio"><img src="iconos/icono.svg" alt="" width="40" height="40"><span><strong>Cuentas Claras</strong><small id="tienda"></small></span></a>
+  <nav id="menu" aria-label="Menú principal"></nav>
+</header>
+<main id="contenido" tabindex="-1">
+  <noscript>Este programa necesita JavaScript. Actívelo en su navegador para usarlo.</noscript>
+</main>
+<p id="sin-guardar" hidden>Este navegador no permite guardar datos, quizá porque está en modo privado. Lo que anote se perderá al cerrar.</p>
+<div id="avisos" class="avisos" role="status"></div>
+<div id="papel" aria-hidden="true"></div>
+
+<script src="js/nucleo.js"></script>
+<script src="js/datos.js"></script>
+<script src="js/contabilidad.js"></script>
+<script src="js/operaciones.js"></script>
+<script src="js/interfaz.js"></script>
+<script src="js/vistas/inicio.js"></script>
+<script src="js/vistas/vender.js"></script>
+<script src="js/vistas/ventas.js"></script>
+<script src="js/vistas/productos.js"></script>
+<script src="js/vistas/compras.js"></script>
+<script src="js/vistas/fiados.js"></script>
+<script src="js/vistas/dinero.js"></script>
+<script src="js/vistas/reportes.js"></script>
+<script src="js/vistas/ajustes.js"></script>
+<script src="js/ejemplo.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

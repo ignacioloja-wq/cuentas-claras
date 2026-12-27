@@ -1,0 +1,10 @@
+/* Impresión de reportes y de recibos (rollo de 80 mm o menos). */
+.tapa, .avisos, .noimprime, dialog, #sin-guardar { display: none !important; }
+body { background: #fff; font-size: 11pt; }
+main { margin: 0; padding: 0; }
+.solo-papel { display: block; }
+.marco { border: 0; overflow: visible; }
+section { break-inside: avoid; }
+.imprime-recibo main { display: none; }
+.imprime-recibo #papel { display: block; max-width: 72mm; font-size: 10pt; }
+.imprime-recibo .recibo { border: 0; padding: 0; }
